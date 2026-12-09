@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joy Whyte Common Ground | Higher education strategy, governance and facilitation</title>
+  <meta name="description" content="Independent strategic advice, consultancy and inclusive facilitation for higher education institutions and other organisations, by Joy Whyte.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1d2623;
+      --paper: #f7f6f2;
+      --moss: #3d5a4c;
+      --moss-deep: #2a4037;
+      --stone: #5f6a66;
+      --rule: #d9d6cc;
+      --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+      --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      color-scheme: light;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+
+    a { color: var(--moss-deep); text-underline-offset: 0.2em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--moss); outline-offset: 3px; border-radius: 2px; }
+
+    .wrap {
+      width: min(100% - 2.5rem, 62rem);
+      margin-inline: auto;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding-block: 1.1rem;
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      z-index: 10;
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+    }
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+      font-size: 0.95rem;
+    }
+    nav a { color: var(--stone); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(3.5rem, 9vw, 7rem) clamp(3rem, 7vw, 5rem);
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2.5rem, 6.4vw, 4.6rem);
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      max-width: 14ch;
+    }
+    .hero .lede {
+      font-family: var(--serif);
+      font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+      line-height: 1.35;
+      color: var(--moss-deep);
+      max-width: 36ch;
+      margin: 0 0 1.5rem;
+    }
+    .hero .intro {
+      max-width: 60ch;
+      margin: 0 0 2.25rem;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--moss);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.5rem;
+      border-radius: 2px;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+    .button:hover { background: var(--moss-deep); color: #fff; }
+
+    /* Sections */
+    section {
+      border-top: 1px solid var(--rule);
+      padding-block: clamp(3rem, 7vw, 5rem);
+    }
+    .split {
+      display: grid;
+      gap: 1.5rem 4rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 52rem) {
+      .split { grid-template-columns: 14rem 1fr; }
+    }
+    h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.75rem, 3.4vw, 2.3rem);
+      line-height: 1.15;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .section-body p { margin: 0 0 1.1rem; max-width: 62ch; }
+    .section-body p:last-child { margin-bottom: 0; }
+
+    /* Areas of work */
+    .areas {
+      display: grid;
+      gap: 2.25rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 40rem) {
+      .areas { grid-template-columns: 1fr 1fr; gap: 2.5rem 3.5rem; }
+    }
+    .areas h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.3rem;
+      margin: 0 0 0.5rem;
+      color: var(--ink);
+    }
+    .areas p { margin: 0; color: #323c38; }
+
+    /* Contact */
+    .contact p { margin: 0 0 1.25rem; max-width: 56ch; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+      margin-top: 1.5rem;
+    }
+    .links a { font-weight: 500; }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding-block: 2rem;
+      font-size: 0.9rem;
+      color: var(--stone);
+    }
+
+    @media (max-width: 40rem) {
+      nav ul { gap: 1rem; }
+      .button { width: 100%; text-align: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Joy Whyte Common Ground</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Areas of work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <div class="wrap hero">
+      <h1>Cultivating Connection and Growth</h1>
+      <p class="lede">Higher education transformation, governance and student experience</p>
+      <p class="intro">Strategic advice, consultancy and inclusive facilitation to help higher education institutions and other organisations navigate complex challenges, deliver change and build effective working relationships.</p>
+      <p class="intro">Drawing on almost 25 years' experience across two Russell Group universities, I bring strategic perspective, practical institutional knowledge and experience of working through complex organisational issues.</p>
+      <a class="button" href="#contact">Let's talk</a>
+    </div>
+
+    <section id="about">
+      <div class="wrap split">
+        <h2>About Joy</h2>
+        <div class="section-body">
+          <p>I am an independent higher education consultant and facilitator with extensive experience of leading institutional strategy, organisational change and complex work across higher education.</p>
+          <p>I have worked for almost 25 years across King's College London and the London School of Economics &amp; Political Science. At King's, I held senior strategic responsibility for education, student support and wellbeing, and student success, including delegated Registrar-level responsibilities.</p>
+          <p>My experience spans institutional governance and regulation, policy development and implementation, organisational transformation, student-facing services, equality, diversity and inclusion, and complex and sensitive institutional challenges.</p>
+          <p>I combine strategic perspective with an understanding of the practical realities of delivering change in complex institutions. I value thoughtful challenge, constructive relationships and bringing different perspectives together to find a way forward.</p>
+          <p>Through Joy Whyte Common Ground, I provide independent consultancy, strategic advice and facilitation to support organisations navigating change and working through difficult or complex issues.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap split">
+        <h2>Areas of work</h2>
+        <div class="areas">
+          <div>
+            <h3>Strategy and organisational transformation</h3>
+            <p>Strategic advice and support with institutional priorities, organisational change, service reviews and the development and implementation of new approaches.</p>
+          </div>
+          <div>
+            <h3>Governance, regulation and policy</h3>
+            <p>Support with governance, regulatory requirements, policy development and review, and translating complex requirements into effective institutional practice.</p>
+          </div>
+          <div>
+            <h3>Student experience, wellbeing and inclusion</h3>
+            <p>Advice on student experience, student support and wellbeing, equality, diversity and inclusion, and the development of effective and inclusive institutional approaches.</p>
+          </div>
+          <div>
+            <h3>Facilitation and organisational development</h3>
+            <p>Facilitating discussions, workshops and complex conversations; helping people work across organisational boundaries, address differences and build common ground.</p>
+          </div>
+          <div>
+            <h3>Mediation</h3>
+            <p>Developing a workplace mediation practice, drawing on extensive experience of facilitating difficult conversations. I have completed the <a href="https://thetcmgroup.com/tcm_course/national-certificate-in-workplace-mediation/" target="_blank" rel="noopener">TCM Workplace Mediation course</a> and am awaiting final accreditation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap split">
+        <h2>Let's talk</h2>
+        <div class="section-body">
+          <p>If you are considering a piece of work, facing a complex organisational challenge or would like to explore how I might help, please get in touch.</p>
+          <p><a class="button" href="mailto:joy@joywhytecommonground.co.uk">Email Joy</a></p>
+          <div class="links">
+            <a href="https://www.linkedin.com/in/joymwhyte/" target="_blank" rel="noopener">Connect with Joy on LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      &copy; <span id="year"></span> Joy Whyte Common Ground
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
